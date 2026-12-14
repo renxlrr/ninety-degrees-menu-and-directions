@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 import heroImage from "@/assets/cafe-hero.webp";
-import friendsImage from "@/assets/cafe-friends.webp";
+import interiorImage from "@/assets/cafe-interior.png.asset.json";
 import { Brand } from "@/components/brand";
 import { MenuSection } from "@/components/menu-section";
 import { SiteHeader } from "@/components/site-header";
@@ -202,10 +202,10 @@ function Index() {
             <div className="mt-14 grid overflow-hidden rounded-[2rem] bg-espresso text-cream shadow-lift lg:grid-cols-[1.15fr_0.85fr]">
               <div className="relative min-h-[320px] overflow-hidden sm:min-h-[420px] lg:min-h-[500px]">
                 <img
-                  src={friendsImage}
-                  alt="Two friends sharing coffee and conversation at a cozy café table"
-                  width="1536"
-                  height="1024"
+                  src={interiorImage.url}
+                  alt="A cozy corner at 90 degrees with wooden tables, warm pendant lights and plants"
+                  width="828"
+                  height="690"
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover"
                 />
@@ -286,11 +286,11 @@ function Index() {
                       Call us
                     </h3>
                     <a
-                      href="tel:+201022818507"
+                      href="tel:+201023703706"
                       className="mt-2 inline-block rounded-sm font-display text-xl font-medium tracking-[-0.025em] text-cream transition-colors hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream"
                       dir="ltr"
                     >
-                      010 2281 8507
+                      01023703706
                     </a>
                   </div>
                 </div>
@@ -360,19 +360,25 @@ function Index() {
                 Location
               </a>
             </nav>
-            <div className="flex items-center gap-2" aria-label="Social media links coming soon">
-              <span
-                className="grid h-10 w-10 place-items-center rounded-full border border-dark-line text-cream/45"
-                title="Instagram link coming soon"
+            <div className="flex items-center gap-2" aria-label="Social media links">
+              <a
+                href="https://www.instagram.com/90speciality?lqvp=bWxuNjNpOG9pdjE0"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="grid h-10 w-10 place-items-center rounded-full border border-dark-line text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream"
+                aria-label="Instagram"
               >
                 <Instagram className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <span
-                className="grid h-10 w-10 place-items-center rounded-full border border-dark-line text-cream/45"
-                title="Facebook link coming soon"
+              </a>
+              <a
+                href="https://www.facebook.com/share/1QkXUPqVzu/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="grid h-10 w-10 place-items-center rounded-full border border-dark-line text-cream/70 transition-colors hover:text-cream focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cream"
+                aria-label="Facebook"
               >
                 <Facebook className="h-4 w-4" aria-hidden="true" />
-              </span>
+              </a>
             </div>
           </div>
           <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-dark-line pt-6 text-[0.7rem] text-cream/40">
